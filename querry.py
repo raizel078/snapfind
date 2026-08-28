@@ -4,7 +4,7 @@ from io import BytesIO
 from sentence_transformers import SentenceTransformer
 import chromadb
 
-# load once at startup
+# load once at startup /
 model = SentenceTransformer('clip-ViT-B-32')
 collection = chromadb.PersistentClient(path='vector_db').get_collection('frames')
 
