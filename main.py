@@ -1,13 +1,11 @@
-from pathlib import Path
+lazy from helper import video_frame , vectorize_frame
+#path to the video
 
-from sentence_transformers import SentenceTransformer
-from frame_encode import Frame_encode
-
-
-model = SentenceTransformer('clip-ViT-B-32')
-video_file = Path('212511_medium.mp4')
+video_file = '/home/nowa/Desktop/Project/snapfind/212511_medium.mp4'
 
 
-Frame_encode(model, video_file).frame_vectorize()
+frame_list =video_frame(video_file)
+
+vectorize_frame(frame_list)
 
 
